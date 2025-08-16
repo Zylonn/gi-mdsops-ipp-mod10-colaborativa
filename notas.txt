@@ -1,0 +1,26 @@
+# # Comandos de prueba rápidos # #
+
+# 1) Obtener token de usuario normal
+curl -s -X POST http://localhost:3000/login \
+  -H 'Content-Type: application/json' \
+  -d '{"username":"user","password":"password"}'
+
+# 2) Ver contenido (sin verificar firma)
+curl "http://localhost:3000/token/inspect?token=<TOKEN>"
+
+# 3) Probar acceso con token original
+curl -H "Authorization: Bearer <TOKEN>" http://localhost:3000/whoami
+curl -H "Authorization: Bearer <TOKEN>" http://localhost:3000/admin
+# -> user no entra a /admin
+
+# 4) Modifica el payload en jwt.io (role: admin) y usa el token manipulado:
+curl -H "Authorization: Bearer <TOKEN_MODIFICADO>" http://localhost:3000/admin
+# -> En VULNERABLE=1: entra. En VULNERABLE=0: 401/403.
+
+
+=============================================
+
+# API http://localhost:3000
+
+# Ejecutar (dev usa nodemon)
+npm run dev

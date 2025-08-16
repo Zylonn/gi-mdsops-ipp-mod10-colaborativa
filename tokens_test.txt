@@ -1,0 +1,23 @@
+
+### Token Original
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTUzNzQ3NzMsImV4cCI6MTc1NTM3NTA3M30.1Wh56vaE3NIvzbXt0Vb8gAPdIyGwgxrk03hDTH-glRw
+
+# Decode Payload
+
+eyJzdWIiOiJ1c2VyIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTUzNzQ3NzMsImV4cCI6MTc1NTM3NTA3M30
+{"sub":"user","role":"user","iat":1755374773,"exp":1755375073}
+
+# Modificar Payload
+{"sub":"user","role":"admin","iat":1755374773,"exp":1755375073}
+
+# Endode Payload Modificado
+eyJzdWIiOiJ1c2VyIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU1Mzc0NzczLCJleHAiOjE3NTUzNzUwNzN9
+
+
+### Nuevo Token Modificado
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU1Mzc0NzczLCJleHAiOjE3NTUzNzUwNzN9.1Wh56vaE3NIvzbXt0Vb8gAPdIyGwgxrk03hDTH-glRw
+
+
+
